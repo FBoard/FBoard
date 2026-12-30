@@ -1,0 +1,20 @@
+FBoard Proprietary License
+Copyright (c) 2026 (FBoard Team). All rights reserved.
+
+1. Ownership
+The FBoard Android application (com.fboard.app), including its compiled APK files, binary assets, user interface design, custom font styles, branding, and underlying proprietary source code, is the exclusive intellectual property of Shihab Rahman Sajid and the FBoard Team.
+
+2. Permitted Use
+You are granted a limited, non-exclusive, non-transferable, revocable license to:
+- Download and install official FBoard APK releases on personal Android devices for personal, non-commercial use.
+- Read, view, and reference the documentation, security policies, and public issue trackers hosted in this GitHub repository.
+
+3. Restrictions
+Unless explicitly authorized in writing by the copyright holder, you may NOT:
+- Copy, modify, adapt, translate, or create derivative works of the FBoard application or its assets.
+- Decompile, reverse engineer, disassemble, or otherwise attempt to extract the source code from any compiled APK or release binary.
+- Redistribute, sublicense, sell, rent, or host modified versions of the FBoard APK on third-party platforms.
+- Remove, alter, or obscure any copyright notices, digital signatures, or branding associated with FBoard.
+
+4. Disclaimer of Warranty
+THE SOFTWARE AND REPOSITORY MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
