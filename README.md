@@ -161,3 +161,26 @@ Mobile browsers automatically display this standard warning for every `.apk` fil
 * **Official Releases:** [FBoard on GitHub](https://github.com/FBoard/FBoard.git)
 * **Publisher:** The FBoard Team
 * **Contact Email:** `shihabrahmansajid618@gmail.com`
+* > [!NOTE]
+> **Installation Notice (Android 8.0+ / 2027 Developer Verification)**
+>
+> **FBoard** is an independent, closed-source Android app distributed for free without corporate developer registration. Because it is not registered with Google's paid developer verification program, **some Android phones (depending on your region) may block the standard installation** with an *"App from an unverified developer"* message.
+>
+> **This does not mean the APK is broken or unsafe.** If your phone installs it normally, you can ignore this notice.
+>
+> **What happens if you do NOT turn on the setting below:**
+> * Android will completely block the installation with no **"Install anyway"** button.
+> * Simply unlocking Developer Options or starting the setup without waiting the full 24 hours and turning the toggle **ON** will still block the APK (and any future updates).
+>
+> If Android blocks the installation, you can still install FBoard using either method below:
+>
+> ### Option 1: Instant Install via Shizuku (No 24-Hour Wait)
+> 1. Install **Shizuku** and an ADB installer app (such as **Install with Options** or **App Manager**) on your phone.
+> 2. Start Shizuku via Wireless Debugging and select the **FBoard APK** to install immediately.
+>
+> ### Option 2: Built-In Android Developer Options Toggle
+> 1. Open **Settings > About phone** and tap **Build number** 7 times to unlock Developer Options.
+> 2. Go to **Settings > System > Developer options** and turn on **Allow apps from unverified developers**.
+> 3. Restart your phone and wait out Android's one-time **24-hour security delay**.
+> 4. Return to **Developer options**, confirm the toggle with your PIN/fingerprint to actually turn it **ON**, and tap **Install anyway** when opening the FBoard APK.
+
